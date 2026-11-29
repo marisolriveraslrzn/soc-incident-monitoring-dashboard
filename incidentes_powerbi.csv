@@ -1,0 +1,121 @@
+id_incidente,fecha_deteccion,vector_ataque,severidad,estado,analista_asignado,tiempo_resolucion_min,ciudad,pais,latitud,longitud
+INC-1001,2026-11-24 22:00:00,Escaneo de Puertos,Baja,Cerrado,Analista_L1_A,112,Singapore,Singapore,1.3521,103.8198
+INC-1002,2026-11-28 02:00:00,Acceso No Autorizado,Alta,Cerrado,Analista_L2_Sec,19,Mexico City,Mexico,19.4326,-99.1332
+INC-1003,2026-10-03 22:00:00,Fuerza Bruta SSH,Baja,Contención,Analista_L2_Sec,347,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1004,2026-10-18 08:00:00,Acceso No Autorizado,Alta,En Investigación,Analista_L1_A,90,Mexico City,Mexico,19.4326,-99.1332
+INC-1005,2026-10-25 02:00:00,Phishing,Alta,Cerrado,Analista_L2_Sec,58,London,UK,51.5074,-0.1278
+INC-1006,2026-10-25 02:00:00,Escaneo de Puertos,Baja,Cerrado,Analista_L1_A,109,Sydney,Australia,-33.8688,151.2093
+INC-1007,2026-11-01 00:00:00,Acceso No Autorizado,Alta,Cerrado,Analista_L1_A,73,New York,USA,40.7128,-74.006
+INC-1008,2026-11-16 03:00:00,Malware Endpoint,Baja,Cerrado,Analista_L2_Sec,245,Tokyo,Japan,35.6762,139.6503
+INC-1009,2026-11-19 15:00:00,Phishing,Baja,Cerrado,Analista_L2_Sec,208,New York,USA,40.7128,-74.006
+INC-1010,2026-10-08 04:00:00,Phishing,Alta,En Investigación,Analista_L1_B,61,London,UK,51.5074,-0.1278
+INC-1011,2026-10-15 06:00:00,Fuerza Bruta SSH,Media,Cerrado,Analista_L2_Sec,96,Santiago,Chile,-33.4489,-70.6693
+INC-1012,2026-11-22 08:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L1_A,254,Mexico City,Mexico,19.4326,-99.1332
+INC-1013,2026-10-24 09:00:00,Acceso No Autorizado,Crítica,Cerrado,Analista_L2_Sec,22,Mexico City,Mexico,19.4326,-99.1332
+INC-1014,2026-10-20 22:00:00,Escaneo de Puertos,Alta,En Investigación,Analista_L1_B,42,Singapore,Singapore,1.3521,103.8198
+INC-1015,2026-11-18 18:00:00,Escaneo de Puertos,Alta,Cerrado,Analista_L2_Sec,65,Sydney,Australia,-33.8688,151.2093
+INC-1016,2026-11-25 05:00:00,Escaneo de Puertos,Media,Cerrado,Analista_L1_A,347,Tokyo,Japan,35.6762,139.6503
+INC-1017,2026-11-16 08:00:00,Acceso No Autorizado,Baja,En Investigación,Analista_L2_Sec,245,Mexico City,Mexico,19.4326,-99.1332
+INC-1018,2026-10-20 02:00:00,Fuerza Bruta SSH,Crítica,Contención,Analista_L1_B,21,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1019,2026-10-10 17:00:00,Fuerza Bruta SSH,Baja,En Investigación,Analista_L2_Sec,257,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1020,2026-11-02 22:00:00,Malware Endpoint,Media,Contención,Analista_L1_B,65,Paris,France,48.8566,2.3522
+INC-1021,2026-11-28 10:00:00,Acceso No Autorizado,Alta,Cerrado,Analista_L2_Sec,29,Mexico City,Mexico,19.4326,-99.1332
+INC-1022,2026-10-26 10:00:00,Malware Endpoint,Media,Cerrado,Analista_L2_Sec,194,Paris,France,48.8566,2.3522
+INC-1023,2026-11-13 02:00:00,Acceso No Autorizado,Alta,Cerrado,Analista_L2_Sec,79,Mexico City,Mexico,19.4326,-99.1332
+INC-1024,2026-11-22 08:00:00,Escaneo de Puertos,Baja,Cerrado,Analista_L2_Sec,60,Tokyo,Japan,35.6762,139.6503
+INC-1025,2026-11-21 11:00:00,Phishing,Media,Cerrado,Analista_L1_B,182,London,UK,51.5074,-0.1278
+INC-1026,2026-10-06 07:00:00,Acceso No Autorizado,Baja,Cerrado,Analista_L1_A,308,New York,USA,40.7128,-74.006
+INC-1027,2026-10-07 06:00:00,Acceso No Autorizado,Crítica,Cerrado,Analista_L1_A,75,New York,USA,40.7128,-74.006
+INC-1028,2026-11-17 06:00:00,Acceso No Autorizado,Baja,Contención,Analista_L1_B,336,Madrid,Spain,40.4168,-3.7038
+INC-1029,2026-10-18 12:00:00,Malware Endpoint,Alta,Cerrado,Analista_L1_B,72,Paris,France,48.8566,2.3522
+INC-1030,2026-10-11 16:00:00,Phishing,Baja,Cerrado,Analista_L1_A,343,Toronto,Canada,43.6532,-79.3832
+INC-1031,2026-10-21 00:00:00,Phishing,Media,Cerrado,Analista_L2_Sec,90,Toronto,Canada,43.6532,-79.3832
+INC-1032,2026-10-20 21:00:00,Phishing,Baja,Cerrado,Analista_L1_A,181,Toronto,Canada,43.6532,-79.3832
+INC-1033,2026-10-25 03:00:00,Fuerza Bruta SSH,Media,Contención,Analista_L1_A,352,Santiago,Chile,-33.4489,-70.6693
+INC-1034,2026-11-19 13:00:00,Malware Endpoint,Media,En Investigación,Analista_L1_A,109,Berlin,Germany,52.52,13.405
+INC-1035,2026-11-26 14:00:00,Malware Endpoint,Media,En Investigación,Analista_L1_B,87,Paris,France,48.8566,2.3522
+INC-1036,2026-11-27 20:00:00,Phishing,Media,Cerrado,Analista_L1_B,233,Toronto,Canada,43.6532,-79.3832
+INC-1037,2026-10-10 16:00:00,Fuerza Bruta SSH,Baja,Contención,Analista_L1_B,276,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1038,2026-10-17 00:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_B,110,Santiago,Chile,-33.4489,-70.6693
+INC-1039,2026-10-05 16:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L1_A,145,Madrid,Spain,40.4168,-3.7038
+INC-1040,2026-11-05 01:00:00,Fuerza Bruta SSH,Media,En Investigación,Analista_L1_A,254,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1041,2026-10-01 13:00:00,Escaneo de Puertos,Crítica,En Investigación,Analista_L1_B,86,Sydney,Australia,-33.8688,151.2093
+INC-1042,2026-11-26 20:00:00,Fuerza Bruta SSH,Alta,Cerrado,Analista_L1_B,22,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1043,2026-11-19 19:00:00,Phishing,Alta,Cerrado,Analista_L1_A,89,New York,USA,40.7128,-74.006
+INC-1044,2026-11-11 01:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L1_A,101,New York,USA,40.7128,-74.006
+INC-1045,2026-10-17 05:00:00,Phishing,Baja,Cerrado,Analista_L1_B,351,New York,USA,40.7128,-74.006
+INC-1046,2026-10-22 09:00:00,Phishing,Media,Contención,Analista_L1_A,358,London,UK,51.5074,-0.1278
+INC-1047,2026-11-18 14:00:00,Escaneo de Puertos,Media,Cerrado,Analista_L2_Sec,220,Tokyo,Japan,35.6762,139.6503
+INC-1048,2026-10-21 17:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_B,97,São Paulo,Brazil,-23.5505,-46.6333
+INC-1049,2026-10-02 04:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L1_A,169,New York,USA,40.7128,-74.006
+INC-1050,2026-11-13 13:00:00,Escaneo de Puertos,Baja,Cerrado,Analista_L1_A,205,Sydney,Australia,-33.8688,151.2093
+INC-1051,2026-10-14 20:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L2_Sec,330,New York,USA,40.7128,-74.006
+INC-1052,2026-10-02 01:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L2_Sec,128,Madrid,Spain,40.4168,-3.7038
+INC-1053,2026-10-23 22:00:00,Phishing,Baja,Contención,Analista_L1_A,204,London,UK,51.5074,-0.1278
+INC-1054,2026-11-21 23:00:00,Escaneo de Puertos,Baja,Cerrado,Analista_L2_Sec,195,Tokyo,Japan,35.6762,139.6503
+INC-1055,2026-11-13 12:00:00,Phishing,Media,Cerrado,Analista_L2_Sec,201,London,UK,51.5074,-0.1278
+INC-1056,2026-10-05 03:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_A,286,Santiago,Chile,-33.4489,-70.6693
+INC-1057,2026-11-17 10:00:00,Acceso No Autorizado,Alta,Cerrado,Analista_L1_A,34,Madrid,Spain,40.4168,-3.7038
+INC-1058,2026-11-16 22:00:00,Escaneo de Puertos,Baja,Contención,Analista_L2_Sec,280,Singapore,Singapore,1.3521,103.8198
+INC-1059,2026-10-12 06:00:00,Escaneo de Puertos,Baja,Cerrado,Analista_L1_B,187,Singapore,Singapore,1.3521,103.8198
+INC-1060,2026-11-27 06:00:00,Acceso No Autorizado,Baja,En Investigación,Analista_L2_Sec,139,New York,USA,40.7128,-74.006
+INC-1061,2026-10-21 13:00:00,Fuerza Bruta SSH,Alta,En Investigación,Analista_L1_A,57,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1062,2026-11-05 12:00:00,Fuerza Bruta SSH,Alta,Cerrado,Analista_L1_A,28,Santiago,Chile,-33.4489,-70.6693
+INC-1063,2026-11-03 00:00:00,Malware Endpoint,Alta,Cerrado,Analista_L1_A,59,Tokyo,Japan,35.6762,139.6503
+INC-1064,2026-10-27 10:00:00,Fuerza Bruta SSH,Alta,Cerrado,Analista_L1_A,39,Santiago,Chile,-33.4489,-70.6693
+INC-1065,2026-11-04 09:00:00,Phishing,Media,Cerrado,Analista_L1_B,320,Toronto,Canada,43.6532,-79.3832
+INC-1066,2026-11-04 11:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L1_A,193,Madrid,Spain,40.4168,-3.7038
+INC-1067,2026-10-16 14:00:00,Escaneo de Puertos,Media,Cerrado,Analista_L1_A,282,Tokyo,Japan,35.6762,139.6503
+INC-1068,2026-10-30 20:00:00,Escaneo de Puertos,Alta,En Investigación,Analista_L2_Sec,29,Tokyo,Japan,35.6762,139.6503
+INC-1069,2026-11-03 05:00:00,Fuerza Bruta SSH,Alta,Cerrado,Analista_L1_A,70,Santiago,Chile,-33.4489,-70.6693
+INC-1070,2026-10-01 12:00:00,Acceso No Autorizado,Media,Cerrado,Analista_L1_B,95,Mexico City,Mexico,19.4326,-99.1332
+INC-1071,2026-11-27 01:00:00,Acceso No Autorizado,Crítica,Cerrado,Analista_L2_Sec,53,Madrid,Spain,40.4168,-3.7038
+INC-1072,2026-11-13 15:00:00,Malware Endpoint,Media,Cerrado,Analista_L1_B,211,Paris,France,48.8566,2.3522
+INC-1073,2026-11-17 16:00:00,Malware Endpoint,Baja,En Investigación,Analista_L2_Sec,149,Paris,France,48.8566,2.3522
+INC-1074,2026-11-22 21:00:00,Malware Endpoint,Media,Contención,Analista_L1_A,206,Tokyo,Japan,35.6762,139.6503
+INC-1075,2026-10-19 07:00:00,Acceso No Autorizado,Media,Contención,Analista_L2_Sec,298,Mexico City,Mexico,19.4326,-99.1332
+INC-1076,2026-11-08 01:00:00,Fuerza Bruta SSH,Media,Contención,Analista_L1_B,146,Santiago,Chile,-33.4489,-70.6693
+INC-1077,2026-11-26 14:00:00,Acceso No Autorizado,Baja,Contención,Analista_L1_B,180,Madrid,Spain,40.4168,-3.7038
+INC-1078,2026-11-27 18:00:00,Fuerza Bruta SSH,Media,Cerrado,Analista_L1_A,185,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1079,2026-11-10 22:00:00,Phishing,Media,En Investigación,Analista_L1_B,354,Toronto,Canada,43.6532,-79.3832
+INC-1080,2026-10-17 23:00:00,Malware Endpoint,Alta,En Investigación,Analista_L1_B,33,Berlin,Germany,52.52,13.405
+INC-1081,2026-11-26 08:00:00,Phishing,Media,En Investigación,Analista_L1_A,325,New York,USA,40.7128,-74.006
+INC-1082,2026-11-10 00:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_B,297,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1083,2026-11-27 08:00:00,Acceso No Autorizado,Media,Contención,Analista_L1_B,318,Mexico City,Mexico,19.4326,-99.1332
+INC-1084,2026-11-06 18:00:00,Acceso No Autorizado,Alta,En Investigación,Analista_L1_A,75,New York,USA,40.7128,-74.006
+INC-1085,2026-11-08 18:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L2_Sec,182,São Paulo,Brazil,-23.5505,-46.6333
+INC-1086,2026-10-24 19:00:00,Escaneo de Puertos,Media,Cerrado,Analista_L1_B,223,Sydney,Australia,-33.8688,151.2093
+INC-1087,2026-11-16 11:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_B,138,Santiago,Chile,-33.4489,-70.6693
+INC-1088,2026-10-19 15:00:00,Malware Endpoint,Baja,Cerrado,Analista_L2_Sec,272,Tokyo,Japan,35.6762,139.6503
+INC-1089,2026-10-06 16:00:00,Malware Endpoint,Baja,En Investigación,Analista_L2_Sec,70,Paris,France,48.8566,2.3522
+INC-1090,2026-11-19 12:00:00,Phishing,Media,Cerrado,Analista_L1_B,274,London,UK,51.5074,-0.1278
+INC-1091,2026-11-16 07:00:00,Acceso No Autorizado,Alta,Contención,Analista_L1_A,43,Mexico City,Mexico,19.4326,-99.1332
+INC-1092,2026-10-24 15:00:00,Phishing,Media,En Investigación,Analista_L1_B,267,Toronto,Canada,43.6532,-79.3832
+INC-1093,2026-10-15 11:00:00,Fuerza Bruta SSH,Alta,Contención,Analista_L2_Sec,65,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1094,2026-11-20 21:00:00,Phishing,Media,Cerrado,Analista_L2_Sec,129,London,UK,51.5074,-0.1278
+INC-1095,2026-11-09 18:00:00,Escaneo de Puertos,Baja,En Investigación,Analista_L1_B,292,Singapore,Singapore,1.3521,103.8198
+INC-1096,2026-10-29 06:00:00,Malware Endpoint,Media,Cerrado,Analista_L1_B,101,Tokyo,Japan,35.6762,139.6503
+INC-1097,2026-11-10 12:00:00,Acceso No Autorizado,Baja,Cerrado,Analista_L1_B,95,Madrid,Spain,40.4168,-3.7038
+INC-1098,2026-11-25 23:00:00,Phishing,Baja,Cerrado,Analista_L1_A,138,New York,USA,40.7128,-74.006
+INC-1099,2026-10-21 17:00:00,Phishing,Baja,Contención,Analista_L1_A,191,London,UK,51.5074,-0.1278
+INC-1100,2026-11-01 20:00:00,Acceso No Autorizado,Baja,Cerrado,Analista_L1_A,115,Mexico City,Mexico,19.4326,-99.1332
+INC-1101,2026-11-19 18:00:00,Escaneo de Puertos,Baja,Contención,Analista_L2_Sec,263,Sydney,Australia,-33.8688,151.2093
+INC-1102,2026-10-18 07:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L2_Sec,121,São Paulo,Brazil,-23.5505,-46.6333
+INC-1103,2026-11-18 16:00:00,Escaneo de Puertos,Alta,Contención,Analista_L1_B,62,Tokyo,Japan,35.6762,139.6503
+INC-1104,2026-10-07 06:00:00,Escaneo de Puertos,Media,Cerrado,Analista_L1_B,114,Sydney,Australia,-33.8688,151.2093
+INC-1105,2026-11-07 08:00:00,Malware Endpoint,Crítica,Cerrado,Analista_L1_B,81,Berlin,Germany,52.52,13.405
+INC-1106,2026-11-25 21:00:00,Acceso No Autorizado,Baja,En Investigación,Analista_L1_B,197,Mexico City,Mexico,19.4326,-99.1332
+INC-1107,2026-10-28 21:00:00,Phishing,Alta,Cerrado,Analista_L1_B,74,New York,USA,40.7128,-74.006
+INC-1108,2026-11-19 00:00:00,Malware Endpoint,Media,Cerrado,Analista_L1_A,226,Tokyo,Japan,35.6762,139.6503
+INC-1109,2026-10-16 21:00:00,Escaneo de Puertos,Media,Cerrado,Analista_L1_B,201,Sydney,Australia,-33.8688,151.2093
+INC-1110,2026-11-17 19:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_A,268,Santiago,Chile,-33.4489,-70.6693
+INC-1111,2026-11-12 01:00:00,Fuerza Bruta SSH,Media,En Investigación,Analista_L2_Sec,311,Santiago,Chile,-33.4489,-70.6693
+INC-1112,2026-11-08 14:00:00,Phishing,Alta,Cerrado,Analista_L1_A,46,London,UK,51.5074,-0.1278
+INC-1113,2026-10-27 12:00:00,Escaneo de Puertos,Media,En Investigación,Analista_L2_Sec,236,Tokyo,Japan,35.6762,139.6503
+INC-1114,2026-11-06 16:00:00,Acceso No Autorizado,Crítica,Cerrado,Analista_L1_B,73,New York,USA,40.7128,-74.006
+INC-1115,2026-10-24 11:00:00,Fuerza Bruta SSH,Media,Cerrado,Analista_L2_Sec,221,Buenos Aires,Argentina,-34.6037,-58.3816
+INC-1116,2026-10-11 13:00:00,Fuerza Bruta SSH,Alta,Cerrado,Analista_L1_A,76,Santiago,Chile,-33.4489,-70.6693
+INC-1117,2026-10-24 23:00:00,Acceso No Autorizado,Alta,Contención,Analista_L1_B,39,Madrid,Spain,40.4168,-3.7038
+INC-1118,2026-10-26 15:00:00,Fuerza Bruta SSH,Baja,Cerrado,Analista_L1_A,333,Santiago,Chile,-33.4489,-70.6693
+INC-1119,2026-10-12 04:00:00,Phishing,Baja,Contención,Analista_L1_B,124,Toronto,Canada,43.6532,-79.3832
+INC-1120,2026-11-24 19:00:00,Malware Endpoint,Alta,Cerrado,Analista_L1_A,51,Paris,France,48.8566,2.3522
